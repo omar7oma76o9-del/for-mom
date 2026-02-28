@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>إلى أمي الغالية</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    background: #f5f1e6; /* بيج هادئ */
+    font-family: 'Tahoma', sans-serif;
+    color: #5a4636;
+    text-align: center;
+}
+
+.container {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+#text {
+    font-size: 20px;
+    line-height: 2.2;
+    white-space: pre-line;
+    border-right: 2px solid #5a4636;
+    display: inline-block;
+    padding-right: 5px;
+    min-height: 400px;
+}
+
+button {
+    padding: 14px 28px;
+    font-size: 18px;
+    background: #d8cbb8;
+    color: #5a4636;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-bottom: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>إلى أمي الغالية 🤍</h1>
+    <button onclick="startTyping()">اضغطي هنا يا أمي</button>
+    <div id="text"></div>
+</div>
+
+<script>
+
+const message = `أمي يا بداية العمر
+يا أول نبض في صدري
+يا أول دفء عرفته روحي
+يا أول حضن علّمني الأمان
+
+أمي يا نور البيت
+يا سر الطمأنينة في الزمان
+يا بسمة الصباح
+يا راحة القلب إذا حان التعب
+
+أمي يا دعوة الفجر
+يا دمعة الفرح
+يا يدًا امتدت لي
+كلما تعثرت في الطريق
+
+أمي يا وطنًا صغيرًا
+يحملني كلما ضاقت الدنيا
+يا قلبًا لا يعرف القسوة
+ولا يعرف إلا الحنان
+
+أمي يا زهرة أيامي
+يا عطر سنيني
+يا قصة عمري
+يا أجمل عنوان
+
+أمي يا من سهرت الليالي
+كي أنام مطمئنًا
+وتعبت بصمت
+كي أعيش أنا سعيدًا
+
+أمي يا صبر الأرض
+يا قوة الجبال
+يا رحمة السماء
+يا نعمة الرحمن
+
+أمي يا نبض القلب
+يا سر الحياة
+يا معنى التضحية
+يا مدرسة الإيمان
+
+أمي يا وجه الخير
+يا ضحكة البيت
+يا دفء الشتاء
+يا ظل الصيف
+
+أمي يا أجمل كلمة
+نطق بها لساني
+يا أعظم نعمة
+أنعم الله بها عليّ
+
+أمي يا دعائي الدائم
+يا فرحتي الكبرى
+يا سعادتي الصافية
+يا طمأنينتي الأبدية
+
+أمي يا نور دربي
+يا سكينة روحي
+يا تاج رأسي
+يا فخر اسمي
+
+أمي إن قلت أحبك
+فحبي لا يكفي
+وإن قلت أشتاق لك
+فشوقي لا يوفي
+
+أنت الحياة
+وأنت القلب
+وأنت الروح
+وأنت النبض
+
+أنت البداية
+وأنت النهاية
+وأنت الدعاء
+وأنت الرجاء
+
+اللهم احفظ أمي حفظًا يليق بقلبها
+اللهم أطل في عمرها وألبسها ثوب الصحة والعافية
+اللهم اجعل أيامها فرحًا وسرورًا
+اللهم اكتب لها الجنة بغير حساب
+اللهم اجعلني سببًا في سعادتها
+اللهم لا تريني فيها بأسًا يبكيني
+اللهم ارزقني برها حيّة وميّتة
+اللهم اجعلني لها ولدًا صالحًا كما تمنت
+
+من ابنك الكبير عمر 🤍`;
+
+let i = 0;
+
+function startTyping() {
+    document.querySelector("button").style.display = "none";
+    typeWriter();
+}
+
+function typeWriter() {
+    if (i < message.length) {
+        document.getElementById("text").innerHTML += message.charAt(i);
+        i++;
+        setTimeout(typeWriter, 40);
+    }
+}
+
+</script>
+
+</body>
+  </html>
